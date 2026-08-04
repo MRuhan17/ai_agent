@@ -140,6 +140,11 @@ app = FastAPI(
     title="Indian Weather Agent"
 )
 
+
+@app.get("/")
+def root():
+    return {"status": "ok", "service": "Indian Weather Agent"}
+
 add_routes(
     app,
     chain,
